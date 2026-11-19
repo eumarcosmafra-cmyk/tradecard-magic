@@ -22,6 +22,13 @@
       "when": 1793482688246,
       "tag": "0002_retirada_triplo",
       "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795104045116,
+      "tag": "0003_retirada_novos_itens",
+      "breakpoints": true
     }
   ]
 }
