@@ -40,6 +40,7 @@ export type Database = {
           utm_term: string | null
           whatsapp: string | null
         }
+        ComputedFields: never
         Insert: {
           consent_accepted?: boolean
           consent_at?: string
@@ -113,6 +114,7 @@ export type Database = {
           utm_term: string | null
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           attended?: boolean
           attended_at?: string | null
@@ -169,6 +171,7 @@ export type Database = {
           telefone: string
           volume_interesse: string
         }
+        ComputedFields: never
         Insert: {
           cep: string
           cnpj: string
@@ -210,6 +213,7 @@ export type Database = {
           quantidade: number
           status: string
         }
+        ComputedFields: never
         Insert: {
           atendente?: string | null
           created_at?: string
@@ -251,6 +255,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
