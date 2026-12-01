@@ -36,6 +36,13 @@
       "when": 1796131830426,
       "tag": "0004_retirada_minibb_rayquaza_latas",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796132601224,
+      "tag": "0005_leads_b2b_insert_validation",
+      "breakpoints": true
     }
   ]
 }
