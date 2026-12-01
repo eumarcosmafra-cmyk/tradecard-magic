@@ -29,6 +29,13 @@
       "when": 1795104045116,
       "tag": "0003_retirada_novos_itens",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796131830426,
+      "tag": "0004_retirada_minibb_rayquaza_latas",
+      "breakpoints": true
     }
   ]
 }
